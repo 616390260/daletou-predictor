@@ -16,53 +16,53 @@
   "models": [
     {
       "model": "bayesian",
-      "issues": 88,
-      "tickets": 88,
+      "issues": 89,
+      "tickets": 89,
       "win_tickets": 5,
-      "win_rate": 0.056818181818181816,
+      "win_rate": 0.056179775280898875,
       "first_issue": "26059",
-      "last_issue": "26146",
-      "issue_set_sha256": "35fbc5d6fbd2709bc63ba610bef2959d920b354f8fa6b5885dbde6f85279d9bb",
+      "last_issue": "26147",
+      "issue_set_sha256": "8481d352a4a098d60eb9f7d6507925dc097ddbcdaf2286cf7af6a393421085be",
       "front": {
-        "hits": 63,
-        "slots": 440,
-        "observed": 0.1431818181818182,
+        "hits": 64,
+        "slots": 445,
+        "observed": 0.14382022471910114,
         "theoretical": 0.14285714285714285,
         "null_interval95": [
-          0.11363636363636363,
-          0.175
+          0.11235955056179775,
+          0.17303370786516853
         ],
         "ci95": [
-          0.11363636363636363,
-          0.175
+          0.11235955056179775,
+          0.17303370786516853
         ],
-        "p_value": 0.9999999999999999,
+        "p_value": 0.9425472428061862,
         "adjusted_p_value": 1.0,
         "significant": false
       },
       "back": {
         "hits": 31,
-        "slots": 176,
-        "observed": 0.17613636363636365,
+        "slots": 178,
+        "observed": 0.17415730337078653,
         "theoretical": 0.16666666666666666,
         "null_interval95": [
-          0.11363636363636363,
-          0.2215909090909091
+          0.11797752808988764,
+          0.21910112359550563
         ],
         "ci95": [
-          0.11363636363636363,
-          0.2215909090909091
+          0.11797752808988764,
+          0.21910112359550563
         ],
-        "p_value": 0.7501877894844358,
+        "p_value": 0.7524072666414741,
         "adjusted_p_value": 1.0,
         "significant": false
       },
       "win": {
         "hits": 5,
-        "slots": 88,
-        "observed": 0.056818181818181816,
+        "slots": 89,
+        "observed": 0.056179775280898875,
         "theoretical": 0.06670476108331896,
-        "p_value": 1.0,
+        "p_value": 0.8337436376585193,
         "adjusted_p_value": 1.0,
         "significant": false
       },
@@ -70,53 +70,53 @@
     },
     {
       "model": "ensemble",
-      "issues": 88,
-      "tickets": 88,
+      "issues": 89,
+      "tickets": 89,
       "win_tickets": 6,
-      "win_rate": 0.06818181818181818,
+      "win_rate": 0.06741573033707865,
       "first_issue": "26059",
-      "last_issue": "26146",
-      "issue_set_sha256": "35fbc5d6fbd2709bc63ba610bef2959d920b354f8fa6b5885dbde6f85279d9bb",
+      "last_issue": "26147",
+      "issue_set_sha256": "8481d352a4a098d60eb9f7d6507925dc097ddbcdaf2286cf7af6a393421085be",
       "front": {
-        "hits": 81,
-        "slots": 440,
-        "observed": 0.18409090909090908,
+        "hits": 83,
+        "slots": 445,
+        "observed": 0.18651685393258427,
         "theoretical": 0.14285714285714285,
         "null_interval95": [
-          0.11363636363636363,
-          0.175
+          0.11235955056179775,
+          0.17303370786516853
         ],
         "ci95": [
-          0.11363636363636363,
-          0.175
+          0.11235955056179775,
+          0.17303370786516853
         ],
-        "p_value": 0.01096247201969234,
-        "adjusted_p_value": 0.2740618004923085,
+        "p_value": 0.00611667556815255,
+        "adjusted_p_value": 0.15291688920381377,
         "significant": false
       },
       "back": {
         "hits": 21,
-        "slots": 176,
-        "observed": 0.11931818181818182,
+        "slots": 178,
+        "observed": 0.11797752808988764,
         "theoretical": 0.16666666666666666,
         "null_interval95": [
-          0.11363636363636363,
-          0.2215909090909091
+          0.11797752808988764,
+          0.21910112359550563
         ],
         "ci95": [
-          0.11363636363636363,
-          0.2215909090909091
+          0.11797752808988764,
+          0.21910112359550563
         ],
-        "p_value": 0.08899123466412319,
+        "p_value": 0.07272465607027137,
         "adjusted_p_value": 1.0,
         "significant": false
       },
       "win": {
         "hits": 6,
-        "slots": 88,
-        "observed": 0.06818181818181818,
+        "slots": 89,
+        "observed": 0.06741573033707865,
         "theoretical": 0.06670476108331896,
-        "p_value": 0.831971602800066,
+        "p_value": 1.0,
         "adjusted_p_value": 1.0,
         "significant": false
       },
@@ -124,53 +124,53 @@
     },
     {
       "model": "frequency",
-      "issues": 88,
-      "tickets": 88,
+      "issues": 89,
+      "tickets": 89,
       "win_tickets": 5,
-      "win_rate": 0.056818181818181816,
+      "win_rate": 0.056179775280898875,
       "first_issue": "26059",
-      "last_issue": "26146",
-      "issue_set_sha256": "35fbc5d6fbd2709bc63ba610bef2959d920b354f8fa6b5885dbde6f85279d9bb",
+      "last_issue": "26147",
+      "issue_set_sha256": "8481d352a4a098d60eb9f7d6507925dc097ddbcdaf2286cf7af6a393421085be",
       "front": {
-        "hits": 65,
-        "slots": 440,
-        "observed": 0.14772727272727273,
+        "hits": 66,
+        "slots": 445,
+        "observed": 0.14831460674157304,
         "theoretical": 0.14285714285714285,
         "null_interval95": [
-          0.11363636363636363,
-          0.175
+          0.11235955056179775,
+          0.17303370786516853
         ],
         "ci95": [
-          0.11363636363636363,
-          0.175
+          0.11235955056179775,
+          0.17303370786516853
         ],
-        "p_value": 0.7716915096641099,
+        "p_value": 0.7185984341220726,
         "adjusted_p_value": 1.0,
         "significant": false
       },
       "back": {
         "hits": 27,
-        "slots": 176,
-        "observed": 0.1534090909090909,
+        "slots": 178,
+        "observed": 0.15168539325842698,
         "theoretical": 0.16666666666666666,
         "null_interval95": [
-          0.11363636363636363,
-          0.2215909090909091
+          0.11797752808988764,
+          0.21910112359550563
         ],
         "ci95": [
-          0.11363636363636363,
-          0.2215909090909091
+          0.11797752808988764,
+          0.21910112359550563
         ],
-        "p_value": 0.6723412481960148,
+        "p_value": 0.6729262491377044,
         "adjusted_p_value": 1.0,
         "significant": false
       },
       "win": {
         "hits": 5,
-        "slots": 88,
-        "observed": 0.056818181818181816,
+        "slots": 89,
+        "observed": 0.056179775280898875,
         "theoretical": 0.06670476108331896,
-        "p_value": 1.0,
+        "p_value": 0.8337436376585193,
         "adjusted_p_value": 1.0,
         "significant": false
       },
@@ -178,53 +178,53 @@
     },
     {
       "model": "genetic",
-      "issues": 88,
-      "tickets": 88,
+      "issues": 89,
+      "tickets": 89,
       "win_tickets": 3,
-      "win_rate": 0.03409090909090909,
+      "win_rate": 0.033707865168539325,
       "first_issue": "26059",
-      "last_issue": "26146",
-      "issue_set_sha256": "35fbc5d6fbd2709bc63ba610bef2959d920b354f8fa6b5885dbde6f85279d9bb",
+      "last_issue": "26147",
+      "issue_set_sha256": "8481d352a4a098d60eb9f7d6507925dc097ddbcdaf2286cf7af6a393421085be",
       "front": {
-        "hits": 63,
-        "slots": 440,
-        "observed": 0.1431818181818182,
+        "hits": 64,
+        "slots": 445,
+        "observed": 0.14382022471910114,
         "theoretical": 0.14285714285714285,
         "null_interval95": [
-          0.11363636363636363,
-          0.175
+          0.11235955056179775,
+          0.17303370786516853
         ],
         "ci95": [
-          0.11363636363636363,
-          0.175
+          0.11235955056179775,
+          0.17303370786516853
         ],
-        "p_value": 0.9999999999999999,
+        "p_value": 0.9425472428061862,
         "adjusted_p_value": 1.0,
         "significant": false
       },
       "back": {
         "hits": 27,
-        "slots": 176,
-        "observed": 0.1534090909090909,
+        "slots": 178,
+        "observed": 0.15168539325842698,
         "theoretical": 0.16666666666666666,
         "null_interval95": [
-          0.11363636363636363,
-          0.2215909090909091
+          0.11797752808988764,
+          0.21910112359550563
         ],
         "ci95": [
-          0.11363636363636363,
-          0.2215909090909091
+          0.11797752808988764,
+          0.21910112359550563
         ],
-        "p_value": 0.6723412481960148,
+        "p_value": 0.6729262491377044,
         "adjusted_p_value": 1.0,
         "significant": false
       },
       "win": {
         "hits": 3,
-        "slots": 88,
-        "observed": 0.03409090909090909,
+        "slots": 89,
+        "observed": 0.033707865168539325,
         "theoretical": 0.06670476108331896,
-        "p_value": 0.2861576837954781,
+        "p_value": 0.28672578124930215,
         "adjusted_p_value": 1.0,
         "significant": false
       },
@@ -232,107 +232,107 @@
     },
     {
       "model": "lstm",
-      "issues": 88,
-      "tickets": 88,
+      "issues": 89,
+      "tickets": 89,
       "win_tickets": 14,
-      "win_rate": 0.1590909090909091,
+      "win_rate": 0.15730337078651685,
       "first_issue": "26059",
-      "last_issue": "26146",
-      "issue_set_sha256": "35fbc5d6fbd2709bc63ba610bef2959d920b354f8fa6b5885dbde6f85279d9bb",
+      "last_issue": "26147",
+      "issue_set_sha256": "8481d352a4a098d60eb9f7d6507925dc097ddbcdaf2286cf7af6a393421085be",
       "front": {
-        "hits": 70,
-        "slots": 440,
-        "observed": 0.1590909090909091,
+        "hits": 71,
+        "slots": 445,
+        "observed": 0.15955056179775282,
         "theoretical": 0.14285714285714285,
         "null_interval95": [
-          0.11363636363636363,
-          0.175
+          0.11235955056179775,
+          0.17303370786516853
         ],
         "ci95": [
-          0.11363636363636363,
-          0.175
+          0.11235955056179775,
+          0.17303370786516853
         ],
-        "p_value": 0.30979747392703755,
+        "p_value": 0.27986864038630666,
         "adjusted_p_value": 1.0,
         "significant": false
       },
       "back": {
         "hits": 33,
-        "slots": 176,
-        "observed": 0.1875,
+        "slots": 178,
+        "observed": 0.1853932584269663,
         "theoretical": 0.16666666666666666,
         "null_interval95": [
-          0.11363636363636363,
-          0.2215909090909091
+          0.11797752808988764,
+          0.21910112359550563
         ],
         "ci95": [
-          0.11363636363636363,
-          0.2215909090909091
+          0.11797752808988764,
+          0.21910112359550563
         ],
-        "p_value": 0.45745430131879916,
+        "p_value": 0.4618636610576622,
         "adjusted_p_value": 1.0,
         "significant": false
       },
       "win": {
         "hits": 14,
-        "slots": 88,
-        "observed": 0.1590909090909091,
+        "slots": 89,
+        "observed": 0.15730337078651685,
         "theoretical": 0.06670476108331896,
-        "p_value": 0.0020348613586360295,
-        "adjusted_p_value": 0.05290639532453677,
+        "p_value": 0.002268764293285395,
+        "adjusted_p_value": 0.05898787162542027,
         "significant": false
       },
       "verdict": "多重校正后，未检测到与理论随机基线的显著差异"
     },
     {
       "model": "markov",
-      "issues": 88,
-      "tickets": 88,
+      "issues": 89,
+      "tickets": 89,
       "win_tickets": 9,
-      "win_rate": 0.10227272727272728,
+      "win_rate": 0.10112359550561797,
       "first_issue": "26059",
-      "last_issue": "26146",
-      "issue_set_sha256": "35fbc5d6fbd2709bc63ba610bef2959d920b354f8fa6b5885dbde6f85279d9bb",
+      "last_issue": "26147",
+      "issue_set_sha256": "8481d352a4a098d60eb9f7d6507925dc097ddbcdaf2286cf7af6a393421085be",
       "front": {
-        "hits": 71,
-        "slots": 440,
-        "observed": 0.16136363636363638,
+        "hits": 72,
+        "slots": 445,
+        "observed": 0.16179775280898875,
         "theoretical": 0.14285714285714285,
         "null_interval95": [
-          0.11363636363636363,
-          0.175
+          0.11235955056179775,
+          0.17303370786516853
         ],
         "ci95": [
-          0.11363636363636363,
-          0.175
+          0.11235955056179775,
+          0.17303370786516853
         ],
-        "p_value": 0.24575219832328662,
+        "p_value": 0.22075998885140682,
         "adjusted_p_value": 1.0,
         "significant": false
       },
       "back": {
-        "hits": 24,
-        "slots": 176,
-        "observed": 0.13636363636363635,
+        "hits": 25,
+        "slots": 178,
+        "observed": 0.1404494382022472,
         "theoretical": 0.16666666666666666,
         "null_interval95": [
-          0.11363636363636363,
-          0.2215909090909091
+          0.11797752808988764,
+          0.21910112359550563
         ],
         "ci95": [
-          0.11363636363636363,
-          0.2215909090909091
+          0.11797752808988764,
+          0.21910112359550563
         ],
-        "p_value": 0.2893288866804107,
+        "p_value": 0.3982650370918983,
         "adjusted_p_value": 1.0,
         "significant": false
       },
       "win": {
         "hits": 9,
-        "slots": 88,
-        "observed": 0.10227272727272728,
+        "slots": 89,
+        "observed": 0.10112359550561797,
         "theoretical": 0.06670476108331896,
-        "p_value": 0.19401965784172986,
+        "p_value": 0.19773408003794443,
         "adjusted_p_value": 1.0,
         "significant": false
       },
@@ -340,107 +340,107 @@
     },
     {
       "model": "random",
-      "issues": 88,
-      "tickets": 88,
+      "issues": 89,
+      "tickets": 89,
       "win_tickets": 9,
-      "win_rate": 0.10227272727272728,
+      "win_rate": 0.10112359550561797,
       "first_issue": "26059",
-      "last_issue": "26146",
-      "issue_set_sha256": "35fbc5d6fbd2709bc63ba610bef2959d920b354f8fa6b5885dbde6f85279d9bb",
+      "last_issue": "26147",
+      "issue_set_sha256": "8481d352a4a098d60eb9f7d6507925dc097ddbcdaf2286cf7af6a393421085be",
       "front": {
         "hits": 57,
-        "slots": 440,
-        "observed": 0.12954545454545455,
+        "slots": 445,
+        "observed": 0.12808988764044943,
         "theoretical": 0.14285714285714285,
         "null_interval95": [
-          0.11363636363636363,
-          0.175
+          0.11235955056179775,
+          0.17303370786516853
         ],
         "ci95": [
-          0.11363636363636363,
-          0.175
+          0.11235955056179775,
+          0.17303370786516853
         ],
-        "p_value": 0.4253906663311579,
+        "p_value": 0.3866572035690719,
         "adjusted_p_value": 1.0,
         "significant": false
       },
       "back": {
         "hits": 46,
-        "slots": 176,
-        "observed": 0.26136363636363635,
+        "slots": 178,
+        "observed": 0.25842696629213485,
         "theoretical": 0.16666666666666666,
         "null_interval95": [
-          0.11363636363636363,
-          0.2215909090909091
+          0.11797752808988764,
+          0.21910112359550563
         ],
         "ci95": [
-          0.11363636363636363,
-          0.2215909090909091
+          0.11797752808988764,
+          0.21910112359550563
         ],
-        "p_value": 0.0009046803073660497,
-        "adjusted_p_value": 0.024426368298883342,
+        "p_value": 0.0010064131306708704,
+        "adjusted_p_value": 0.027173154528113502,
         "significant": true
       },
       "win": {
         "hits": 9,
-        "slots": 88,
-        "observed": 0.10227272727272728,
+        "slots": 89,
+        "observed": 0.10112359550561797,
         "theoretical": 0.06670476108331896,
-        "p_value": 0.19401965784172986,
+        "p_value": 0.19773408003794443,
         "adjusted_p_value": 1.0,
         "significant": false
       },
-      "verdict": "后区高于理论随机基线（校正 p=0.0244），仍需后续前瞻验证"
+      "verdict": "后区高于理论随机基线（校正 p=0.0272），仍需后续前瞻验证"
     },
     {
       "model": "transformer",
-      "issues": 88,
-      "tickets": 88,
-      "win_tickets": 10,
-      "win_rate": 0.11363636363636363,
+      "issues": 89,
+      "tickets": 89,
+      "win_tickets": 11,
+      "win_rate": 0.12359550561797752,
       "first_issue": "26059",
-      "last_issue": "26146",
-      "issue_set_sha256": "35fbc5d6fbd2709bc63ba610bef2959d920b354f8fa6b5885dbde6f85279d9bb",
+      "last_issue": "26147",
+      "issue_set_sha256": "8481d352a4a098d60eb9f7d6507925dc097ddbcdaf2286cf7af6a393421085be",
       "front": {
-        "hits": 69,
-        "slots": 440,
-        "observed": 0.15681818181818183,
+        "hits": 71,
+        "slots": 445,
+        "observed": 0.15955056179775282,
         "theoretical": 0.14285714285714285,
         "null_interval95": [
-          0.11363636363636363,
-          0.175
+          0.11235955056179775,
+          0.17303370786516853
         ],
         "ci95": [
-          0.11363636363636363,
-          0.175
+          0.11235955056179775,
+          0.17303370786516853
         ],
-        "p_value": 0.38400018313074846,
+        "p_value": 0.27986864038630666,
         "adjusted_p_value": 1.0,
         "significant": false
       },
       "back": {
-        "hits": 34,
-        "slots": 176,
-        "observed": 0.19318181818181818,
+        "hits": 35,
+        "slots": 178,
+        "observed": 0.19662921348314608,
         "theoretical": 0.16666666666666666,
         "null_interval95": [
-          0.11363636363636363,
-          0.2215909090909091
+          0.11797752808988764,
+          0.21910112359550563
         ],
         "ci95": [
-          0.11363636363636363,
-          0.2215909090909091
+          0.11797752808988764,
+          0.21910112359550563
         ],
-        "p_value": 0.3393607821753115,
+        "p_value": 0.29084849337870866,
         "adjusted_p_value": 1.0,
         "significant": false
       },
       "win": {
-        "hits": 10,
-        "slots": 88,
-        "observed": 0.11363636363636363,
+        "hits": 11,
+        "slots": 89,
+        "observed": 0.12359550561797752,
         "theoretical": 0.06670476108331896,
-        "p_value": 0.08510272656873352,
+        "p_value": 0.05043998494217769,
         "adjusted_p_value": 1.0,
         "significant": false
       },
@@ -448,42 +448,42 @@
     },
     {
       "model": "xgboost",
-      "issues": 88,
-      "tickets": 88,
+      "issues": 89,
+      "tickets": 89,
       "win_tickets": 7,
-      "win_rate": 0.07954545454545454,
+      "win_rate": 0.07865168539325842,
       "first_issue": "26059",
-      "last_issue": "26146",
-      "issue_set_sha256": "35fbc5d6fbd2709bc63ba610bef2959d920b354f8fa6b5885dbde6f85279d9bb",
+      "last_issue": "26147",
+      "issue_set_sha256": "8481d352a4a098d60eb9f7d6507925dc097ddbcdaf2286cf7af6a393421085be",
       "front": {
-        "hits": 64,
-        "slots": 440,
-        "observed": 0.14545454545454545,
+        "hits": 66,
+        "slots": 445,
+        "observed": 0.14831460674157304,
         "theoretical": 0.14285714285714285,
         "null_interval95": [
-          0.11363636363636363,
-          0.175
+          0.11235955056179775,
+          0.17303370786516853
         ],
         "ci95": [
-          0.11363636363636363,
-          0.175
+          0.11235955056179775,
+          0.17303370786516853
         ],
-        "p_value": 0.8846477090176478,
+        "p_value": 0.7185984341220726,
         "adjusted_p_value": 1.0,
         "significant": false
       },
       "back": {
         "hits": 29,
-        "slots": 176,
-        "observed": 0.16477272727272727,
+        "slots": 178,
+        "observed": 0.16292134831460675,
         "theoretical": 0.16666666666666666,
         "null_interval95": [
-          0.11363636363636363,
-          0.2215909090909091
+          0.11797752808988764,
+          0.21910112359550563
         ],
         "ci95": [
-          0.11363636363636363,
-          0.2215909090909091
+          0.11797752808988764,
+          0.21910112359550563
         ],
         "p_value": 1.0,
         "adjusted_p_value": 1.0,
@@ -491,10 +491,10 @@
       },
       "win": {
         "hits": 7,
-        "slots": 88,
-        "observed": 0.07954545454545454,
+        "slots": 89,
+        "observed": 0.07865168539325842,
         "theoretical": 0.06670476108331896,
-        "p_value": 0.5259039055071805,
+        "p_value": 0.6675890046019922,
         "adjusted_p_value": 1.0,
         "significant": false
       },
